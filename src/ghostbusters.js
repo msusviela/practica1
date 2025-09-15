@@ -7,7 +7,7 @@ class Ghost {
 
 let ghosts = [];
 
-const add_ghost = (ghost) => {
+const addGhost = (ghost) => {
   ghosts.push({
     name: ghost.name,
     dangerLevel: ghost.dangerLevel,
@@ -15,14 +15,14 @@ const add_ghost = (ghost) => {
   });
 };
 
-const set_DANGER_LEVEL = (name, level) => {
+const setDangerLevel = (name, level) => {
   const ghost = ghostReports.find((g) => g.name === name);
   if (ghost) {
     ghost.dangerLevel = level;
   }
 };
 
-const CAPTUREGHOST3 = (name) => {
+const captureGhost = (name) => {
   const ghost = ghostReports.find((g) => g.name === name);
   if (ghost) {
       ghost.captured = true;
